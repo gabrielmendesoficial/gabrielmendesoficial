@@ -13,8 +13,8 @@
 ---
 
 ## 📈 Estatísticas
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielmendesoficial&layout=compact&theme=transparent)  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabrielmendesoficial&show_icons=true&theme=transparent)  
+![Top Langs](https://awesome-github-stats.azurewebsites.net/user-stats/gabrielmendesoficial/rank)  
+![GitHub Stats](https://awesome-github-stats.azurewebsites.net/user-stats/gabrielmendesoficial/stats)  
 ---
 
 ## 🌱 Projetos em destaque
@@ -26,8 +26,8 @@
 ## ✨ Um pouco mais sobre mim
 
 🎮 Gosto de jogos, filmes e animes.  
-📡 Atualmente estudando: Engenharia de Software na Escola DNC  
-🎓 Formação: Análise e Desenvolvimento de Software pela FIAP  
+📡 Atualmente estudando: MBA de I.A & Data Science na ....
+🎓 Formação: Análise e Desenvolvimento de Software pela FIAP e Engenharia de Software na Escola DNC  
 🌍 Inglês nível A1  
 🛠️ Criador do servidor de FiveM chamado **FTWNationalCity** e do estúdio **FTWNationalProductions**  
 💡 Sempre tentando aprender algo novo e contribuir com a comunidade, seja ela qual for.

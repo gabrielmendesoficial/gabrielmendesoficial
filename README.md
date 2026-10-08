@@ -29,5 +29,5 @@
 📡 Atualmente estudando: MBA de I.A & Data Science na ....
 🎓 Formação: Análise e Desenvolvimento de Software pela FIAP e Engenharia de Software na Escola DNC  
 🌍 Inglês nível A1  
-🛠️ Criador do servidor de FiveM chamado **FTWNationalCity** e do estúdio **FTWNationalProductions**  
+🛠️ Criador do servidor de FiveM chamado **FTWCityRP** e do estúdio **FTWNationalProductions**  
 💡 Sempre tentando aprender algo novo e contribuir com a comunidade, seja ela qual for.

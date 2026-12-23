@@ -4,6 +4,9 @@
 
 **Desenvolvedor Fullstack** · Java & Spring · TypeScript & React · Dados & IA
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://gabrielcirillo.vercel.app/pt)
+![Visitas no perfil](https://komarev.com/ghpvc/?username=gabrielmendesoficial&label=Visitas&color=2563EB&style=for-the-badge)
+
 </div>
 
 ---
@@ -64,4 +67,13 @@
 
 ![Estatísticas do GitHub](https://awesome-github-stats.azurewebsites.net/user-stats/gabrielmendesoficial?cardType=github&theme=github-dark)
 
+</div>
+
+## 🐍 Meus commits, em forma de lanche
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabrielmendesoficial/gabrielmendesoficial/output/snake-dark.svg">
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/gabrielmendesoficial/gabrielmendesoficial/output/snake.svg">
+</picture>
 </div>

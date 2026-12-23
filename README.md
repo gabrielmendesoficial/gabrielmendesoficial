@@ -62,6 +62,7 @@
 
 <div align="center">
 
-![Estatísticas do GitHub](https://awesome-github-stats.azurewebsites.net/user-stats/gabrielmendesoficial?theme=github-dark&cardType=github)
+![Rank no GitHub](https://awesome-github-stats.azurewebsites.net/user-stats/gabrielmendesoficial/rank)
+![Estatísticas do GitHub](https://awesome-github-stats.azurewebsites.net/user-stats/gabrielmendesoficial/stats)
 
 </div>

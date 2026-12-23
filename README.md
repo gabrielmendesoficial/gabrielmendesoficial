@@ -15,7 +15,7 @@
 
 - 🎓 **Formação:** Análise e Desenvolvimento de Software (FIAP) e Engenharia de Software (Escola DNC)
 - 📡 **Estudando agora:** MBA em I.A. & Data Science
-- 🛠️ **Criador** do servidor de FiveM **FTWCityRP** e do estúdio **FTWNationalProductions**
+- 🛠️ **Criador** do servidor de FiveM **LegacyRP** e do estúdio **FTWNationalProductions**
 - 🌍 **Inglês:** nível A1
 - 🎮 **Fora do código:** jogos, filmes e animes
 - 💡 Sempre tentando aprender algo novo e contribuir com a comunidade, seja ela qual for
@@ -33,8 +33,8 @@ Meu [estúdio](https://github.com/FTWNationalProductions) de jogos e software.
 
 | Projeto | O que é |
 | --- | --- |
-| **The Syndicate: Heisters** | Jogo em desenvolvimento |
-| **FTWCityRP** | Servidor de FiveM, meu primeiro projeto voltado a games |
+| **THE LAST VERSION** | Universo interativo sombrio e cinematográfico, em desenvolvimento |
+| **LegacyRP** (antes FTWCityRP) | Cidade de roleplay no FiveM, meu primeiro projeto voltado a games |
 | **SaaS de landing pages** | Criação e edição de landing pages por um painel administrativo |
 
 ## 🛠️ Stack

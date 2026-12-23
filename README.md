@@ -27,6 +27,16 @@
 | 🔧 **EcoScan** | IA identificadora de lixo, com interação mobile para usuários reportarem resíduos na sua região |
 | 📦 **DroneRescue** | IA para identificação de pessoas em áreas de lama, voltada ao resgate em situações extremas |
 
+## 🎮 FTWNationalProductions
+
+Meu [estúdio](https://github.com/FTWNationalProductions) de jogos e software.
+
+| Projeto | O que é |
+| --- | --- |
+| **The Syndicate: Heisters** | Jogo em desenvolvimento |
+| **FTWCityRP** | Servidor de FiveM, meu primeiro projeto voltado a games |
+| **SaaS de landing pages** | Criação e edição de landing pages por um painel administrativo |
+
 ## 🛠️ Stack
 
 <div align="center">

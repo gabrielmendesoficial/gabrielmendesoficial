@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Hey%2C+my+name+is+Gabriel!;I'm+a+Fullstack+Developer!;I'm+22+years+old!;Ol%C3%A1%2C+meu+nome+%C3%A9+Gabriel!;Sou+um+Desenvolvedor+Fullstack!;Atualmente+tenho+22+anos+de+idade!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Hey%2C+my+name+is+Gabriel!;I'm+a+Fullstack+Developer!;I'm+23+years+old!;Ol%C3%A1%2C+meu+nome+%C3%A9+Gabriel!;Sou+um+Desenvolvedor+Fullstack!;Atualmente+tenho+23+anos+de+idade!)](https://git.io/typing-svg)
 
 **Desenvolvedor Fullstack** · C# & .NET Framework · TypeScript & React · Dados & IA
 
